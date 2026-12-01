@@ -57,3 +57,8 @@ Video 12 was uploaded and filmed by 榴莲馆长. The original closing credits i
 | 49 | 毕业了！我决定给考完的你一个礼物！ | [Douyin](https://www.douyin.com/video/7645514672985656809) | [Published transcript](transcripts/49-%E6%AF%95%E4%B8%9A%E4%BA%86%EF%BC%81%E6%88%91%E5%86%B3%E5%AE%9A%E7%BB%99%E8%80%83%E5%AE%8C%E7%9A%84%E4%BD%A0%E4%B8%80%E4%B8%AA%E7%A4%BC%E7%89%A9%EF%BC%81.md) · re-transcribed |
 | 50 | ⚠️好奇怪！图书馆里的广播今天不一样… | [Douyin](https://www.douyin.com/video/7631415276369983231) | [Published transcript](transcripts/50-%E2%9A%A0%EF%B8%8F%E5%A5%BD%E5%A5%87%E6%80%AA%EF%BC%81%E5%9B%BE%E4%B9%A6%E9%A6%86%E9%87%8C%E7%9A%84%E5%B9%BF%E6%92%AD%E4%BB%8A%E5%A4%A9%E4%B8%8D%E4%B8%80%E6%A0%B7%E2%80%A6.md) |
 | 51 | 沉浸式无滤镜下班！如果你能安全护送她坐回家，就能解锁！ | [Douyin](https://www.douyin.com/video/7010505351866944803) | [Published transcript](transcripts/51-%E6%B2%89%E6%B5%B8%E5%BC%8F%E6%97%A0%E6%BB%A4%E9%95%9C%E4%B8%8B%E7%8F%AD%EF%BC%81%E5%A6%82%E6%9E%9C%E4%BD%A0%E8%83%BD%E5%AE%89%E5%85%A8%E6%8A%A4%E9%80%81%E5%A5%B9%E5%9D%90%E5%9B%9E%E5%AE%B6%EF%BC%8C%E5%B0%B1%E8%83%BD%E8%A7%A3%E9%94%81%EF%BC%81.md) · re-transcribed |
+
+<!-- storage-location -->
+---
+
+Storage: materials for this project that are not code (data, documents, large files), if any, are kept in the owner's Google Drive at `归档/life/yang-sai-transcripts/`.
